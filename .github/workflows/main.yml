@@ -5,6 +5,10 @@ on:
     # Runs at 12am IST
     - cron: '30 18 * * *'
   workflow_dispatch:
+
+permissions:
+  contents: write
+
 jobs:
   update-readme:
     name: Update Readme with Metrics
@@ -14,6 +18,10 @@ jobs:
         with:
           WAKATIME_API_KEY: ${{ secrets.WAKATIME_API_KEY }}
           GH_TOKEN: ${{ secrets.GH_TOKEN }}
+          PUSH_TOKEN: ${{ github.token }}
+          SHOW_AI_CODING: false
+          SHOW_AI_CODE_TIME: false
+          SHOW_TOTAL_CODE_TIME: false
           # SHOW_UPDATED_DATE: false
           SHOW_PROJECTS: false
           SHOW_TIMEZONE: false
