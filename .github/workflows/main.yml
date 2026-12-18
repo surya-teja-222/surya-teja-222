@@ -21,6 +21,7 @@ jobs:
           PUSH_TOKEN: ${{ github.token }}
           SHOW_AI_CODING: false
           SHOW_AI_CODE_TIME: false
+          SHOW_TOTAL_CODE_TIME: false
           # SHOW_UPDATED_DATE: false
           SHOW_PROJECTS: false
           SHOW_TIMEZONE: false
