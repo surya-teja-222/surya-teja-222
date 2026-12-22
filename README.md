@@ -24,23 +24,23 @@
 
 
 <!--START_SECTION:waka-->
-![Code Time](http://img.shields.io/badge/Code%20Time-2%2C316%20hrs%2022%20mins-blue?style=flat)
+![Code Time](http://img.shields.io/badge/Code%20Time-2%2C316%20hrs%2058%20mins-blue?style=flat)
 
-![AI Code Time](http://img.shields.io/badge/AI%20Code%20Time-725%20hrs%207%20mins-blue?style=flat)
+![AI Code Time](http://img.shields.io/badge/AI%20Code%20Time-725%20hrs%2057%20mins-blue?style=flat)
 
-![Profile Views](http://img.shields.io/badge/Profile%20Views-43-blue?style=flat)
+![Profile Views](http://img.shields.io/badge/Profile%20Views-76-blue?style=flat)
 
 **🐱 My GitHub Data** 
 
 > 📦 1.4 MB Used in GitHub's Storage 
  > 
-> 🏆 504 Contributions in the Year 2026
+> 🏆 489 Contributions in the Year 2026
  > 
 > 💼 Opted to Hire
  > 
 > 📜 35 Public Repositories 
  > 
-> 🔑 36 Private Repositories 
+> 🔑 35 Private Repositories 
  > 
 **I'm an Early 🐤** 
 
@@ -67,58 +67,57 @@ Sunday                   93 commits          ██░░░░░░░░░�
 
 ```text
 💬 Programming Languages: 
-Markdown                 9 hrs 21 mins       ██████████████████░░░░░░░   72.26 % 
-Other                    1 hr 37 mins        ███░░░░░░░░░░░░░░░░░░░░░░   12.51 % 
-Python                   50 mins             ██░░░░░░░░░░░░░░░░░░░░░░░   06.52 % 
-TypeScript               46 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   05.96 % 
-Text                     16 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   02.06 % 
+Markdown                 8 hrs 12 mins       ███████████████████░░░░░░   76.65 % 
+Other                    57 mins             ██░░░░░░░░░░░░░░░░░░░░░░░   08.93 % 
+TypeScript               46 mins             ██░░░░░░░░░░░░░░░░░░░░░░░   07.21 % 
+Python                   25 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   03.89 % 
+Text                     16 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   02.50 % 
 
 🔥 Editors: 
-Claude Code              12 hrs 12 mins      ████████████████████████░   94.25 % 
-VS Code                  44 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   05.75 % 
+Claude Code              10 hrs 37 mins      █████████████████████████   99.24 % 
+VS Code                  4 mins              ░░░░░░░░░░░░░░░░░░░░░░░░░   00.76 % 
 
 💻 Operating System: 
-Mac                      12 hrs 57 mins      █████████████████████████   100.00 % 
+Mac                      10 hrs 42 mins      █████████████████████████   100.00 % 
 ```
 
 🤖 **AI Coding This Week** 
 
 ```text
-⏱ AI Coding Time: 12 hrs 53 mins (99.48%)
+⏱ AI Coding Time: 10 hrs 38 mins (99.38%)
 
-✍️ 678 lines written by AI, 0 lines written by hand (100.0% AI-written)
+✍️ 319 lines written by AI, 0 lines written by hand (100.0% AI-written)
 
-🔤 5,053,488 Input Tokens, 1,173,138 Output Tokens
+🔤 4,112,079 Input Tokens, 934,841 Output Tokens
 
-💵 $101.07 Estimated AI Cost This Week
+💵 $77.08 Estimated AI Cost This Week
 
-🧠 17 AI Sessions, 123 AI Prompts
+🧠 12 AI Sessions, 98 AI Prompts
 
-Opus                     682 lines           █████████████████████████   100.00 % 
-GPT                      0 lines             ░░░░░░░░░░░░░░░░░░░░░░░░░   00.00 % 
+Opus                     323 lines           █████████████████████████   100.00 % 
 Haiku                    0 lines             ░░░░░░░░░░░░░░░░░░░░░░░░░   00.00 % 
 
 🔎 AI Coding Insights:
 🤖 AI-Driven — 100.0% of written lines came from AI
-📚 Verbose Prompter — average 1,509 characters per prompt
-🔁 Iterative Prompter — average 7 prompts per session
+📚 Verbose Prompter — average 1,772 characters per prompt
+🔁 Iterative Prompter — average 8 prompts per session
 🚀 High AI Trust — 0.0% of changed lines were hand-edited
 ```
 
 **I Mostly Code in TypeScript** 
 
 ```text
-TypeScript               21 repos            ███████░░░░░░░░░░░░░░░░░░   27.27 % 
-JavaScript               20 repos            ██████░░░░░░░░░░░░░░░░░░░   25.97 % 
-HTML                     5 repos             ██░░░░░░░░░░░░░░░░░░░░░░░   06.49 % 
-Swift                    3 repos             █░░░░░░░░░░░░░░░░░░░░░░░░   03.90 % 
-Shell                    2 repos             █░░░░░░░░░░░░░░░░░░░░░░░░   02.60 % 
+TypeScript               21 repos            ███████░░░░░░░░░░░░░░░░░░   27.63 % 
+JavaScript               20 repos            ███████░░░░░░░░░░░░░░░░░░   26.32 % 
+HTML                     4 repos             █░░░░░░░░░░░░░░░░░░░░░░░░   05.26 % 
+Swift                    3 repos             █░░░░░░░░░░░░░░░░░░░░░░░░   03.95 % 
+Shell                    2 repos             █░░░░░░░░░░░░░░░░░░░░░░░░   02.63 % 
 ```
 
 
 
 
- Last Updated on 22/12/2026 00:55:33 UTC
+ Last Updated on 22/12/2026 23:26:24 UTC
 <!--END_SECTION:waka-->
 
 </details>
