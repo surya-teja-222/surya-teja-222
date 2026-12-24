@@ -23,9 +23,6 @@ measure computer-use agents:
   programmatic grading, and failure diagnosis
 - 🤖 **Agent-driven tooling** for browser exploration and validation
 
-Previously, I was on the founding team at **Scaler AI Labs**, building agent
-environments, evals, and internal AI tools.
-
 ## ✨ Highlights
 
 - Agent evaluation platform for computer-use RL environments
@@ -36,11 +33,6 @@ environments, evals, and internal AI tools.
 
 TypeScript · Python · Next.js · React · Node.js · FastAPI · AWS · Docker ·
 OpenSearch · ClickHouse · Kafka · Redis
-
-## 💬 Ask me about
-
-RL & agent systems · computer-use environments · agent evaluation ·
-realtime infra · search at scale · full-stack products
 
 ## 📫 Connect
 
