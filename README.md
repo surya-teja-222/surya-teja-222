@@ -7,7 +7,7 @@
 I build software for people and AI agents — from product interfaces to
 computer-use environments and agent evaluation at scale.
 
-[itssurya.com](https://itssurya.com) · [Résumé](https://drive.google.com/uc?export=download&id=1L8aAJTZd48JKFa-fypYdiR7vG4X_Wtwu) · [LinkedIn](https://www.linkedin.com/in/suryateja222) · [X](https://x.com/surya_teja_222) · [Work GitHub](https://github.com/suryateja-7)
+[itssurya.com](https://itssurya.com) · [Résumé](https://drive.google.com/uc?export=download&id=1L8aAJTZd48JKFa-fypYdiR7vG4X_Wtwu) · [LinkedIn](https://www.linkedin.com/in/suryadw/) · [X](https://x.com/surya_teja_222) · [Work GitHub](https://github.com/suryateja-7)
 
 </div>
 
@@ -36,4 +36,4 @@ OpenSearch · ClickHouse · Kafka · Redis
 
 ## 📫 Connect
 
-[itssurya.com](https://itssurya.com) · [hi@itssurya.com](mailto:hi@itssurya.com) · [LinkedIn](https://www.linkedin.com/in/suryateja222) · [X](https://x.com/surya_teja_222)
+[itssurya.com](https://itssurya.com) · [hi@itssurya.com](mailto:hi@itssurya.com) · [LinkedIn](https://www.linkedin.com/in/suryadw/) · [X](https://x.com/surya_teja_222)
